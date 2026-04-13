@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nom de Domaine .bj & Hébergement Web au Bénin — AI Bénin SA</title>
+  <meta name="description" content="Enregistrez votre nom de domaine .bj et hébergez votre site web au Bénin avec AI Bénin. Paiement Mobile Money (MTN MoMo & Moov Money)." />
+  <link rel="canonical" href="https://www.aibenin.bj/domaine-bj.html" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+
+    /* ===== AVANTAGES .BJ ===== */
+    .avantages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .avantage-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 24px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .avantage-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--accent);
+    }
+    .avantage-icon {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: rgba(26,60,110,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 28px; margin: 0 auto 18px;
+      color: var(--primary);
+    }
+    .avantage-card h4 { font-size: 16px; margin-bottom: 10px; color: var(--dark); }
+    .avantage-card p  { font-size: 13px; color: var(--gray); line-height: 1.7; }
+
+    /* ===== EXTENSIONS .BJ ===== */
+    .extensions-section {
+      background: linear-gradient(135deg, #0d2444, #1a3c6e);
+      padding: var(--section-py) 0;
+      position: relative; overflow: hidden;
+    }
+    .extensions-section::before {
+      content:''; position:absolute; inset:0;
+      background-image: linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);
+      background-size: 60px 60px;
+    }
+    .extensions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+      position: relative; z-index: 1;
+    }
+    .ext-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.13);
+      border-radius: 12px;
+      padding: 24px 16px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .ext-card:hover {
+      background: rgba(255,255,255,0.13);
+      border-color: rgba(232,160,32,0.5);
+      transform: translateY(-3px);
+    }
+    .ext-name {
+      font-size: 26px; font-weight: 900;
+      color: var(--accent); margin-bottom: 8px;
+    }
+    .ext-desc { font-size: 12px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+    .ext-price {
+      font-size: 15px; font-weight: 700;
+      color: var(--white); margin-top: 12px;
+    }
+
+    /* ===== HÉBERGEMENT ===== */
+    .hebergement-section {
+      padding: var(--section-py) 0;
+      background: var(--gray-light);
+    }
+    .heberg-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      margin-top: 48px;
+    }
+    .heberg-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      transition: var(--transition);
+      position: relative;
+    }
+    .heberg-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(232,160,32,0.12);
+      transform: translateY(-6px);
+    }
+    .heberg-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-6px);
+    }
+    .heberg-card.featured:hover { transform: translateY(-10px); }
+    .heberg-badge {
+      position: absolute; top: 16px; right: -28px;
+      background: var(--accent); color: var(--dark);
+      font-size: 11px; font-weight: 700;
+      padding: 5px 36px;
+      transform: rotate(45deg);
+    }
+    .heberg-header {
+      padding: 28px 28px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .heberg-name {
+      font-size: 20px; font-weight: 800;
+      color: var(--primary); margin-bottom: 6px;
+    }
+    .heberg-desc { font-size: 13px; color: var(--gray); }
+    .heberg-price {
+      font-size: 36px; font-weight: 900;
+      color: var(--dark); margin: 16px 0 4px;
+      line-height: 1;
+    }
+    .heberg-price span { font-size: 13px; font-weight: 400; color: var(--gray); }
+    .heberg-features {
+      padding: 24px 28px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .heberg-feature {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 14px; color: var(--text);
+    }
+    .heberg-feature i { color: var(--accent); font-size: 13px; flex-shrink: 0; }
+    .heberg-footer { padding: 0 28px 28px; }
+
+    /* ===== COMMANDE / PAIEMENT ===== */
+    .commande-section {
+      padding: var(--section-py) 0;
+      background: var(--white);
+    }
+    .commande-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 52px;
+      align-items: start;
+    }
+    .commande-recap {
+      background: linear-gradient(135deg, #0d2444, #1a3c6e);
+      border-radius: 16px; padding: 36px 28px;
+      color: var(--white); position: sticky; top: 120px;
+    }
+    .commande-recap h3 { color: var(--white); font-size: 20px; margin-bottom: 20px; }
+    .recap-item {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+      font-size: 14px; color: rgba(255,255,255,0.8);
+    }
+    .recap-item:last-child { border-bottom: none; }
+    .recap-item strong { color: var(--accent); font-size: 16px; }
+    .recap-total {
+      background: rgba(232,160,32,0.15);
+      border: 1px solid rgba(232,160,32,0.3);
+      border-radius: 10px; padding: 16px 20px;
+      margin-top: 20px; text-align: center;
+    }
+    .recap-total-label { font-size: 12px; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; }
+    .recap-total-amount { font-size: 32px; font-weight: 900; color: var(--accent); margin-top: 4px; }
+
+    /* Formulaire de commande */
+    .commande-form-box {
+      background: var(--gray-light);
+      border-radius: 16px; padding: 40px;
+    }
+    .commande-form-box h3 { font-size: 20px; color: var(--primary); margin-bottom: 24px; }
+
+    /* Sélecteur de formule */
+    .formule-selector {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 10px; margin-bottom: 28px;
+    }
+    .formule-opt {
+      border: 2px solid var(--border);
+      border-radius: 10px; padding: 14px 8px;
+      text-align: center; cursor: pointer;
+      transition: var(--transition); background: var(--white);
+    }
+    .formule-opt:hover { border-color: var(--primary); }
+    .formule-opt.selected {
+      border-color: var(--accent);
+      background: rgba(232,160,32,0.07);
+      box-shadow: 0 0 0 3px rgba(232,160,32,0.15);
+    }
+    .formule-opt .f-name { font-size: 12px; font-weight: 700; color: var(--dark); text-transform: uppercase; }
+    .formule-opt .f-price { font-size: 13px; font-weight: 800; color: var(--accent); margin-top: 4px; }
+
+    /* Sélecteur de paiement */
+    .payment-selector {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 14px; margin-bottom: 24px;
+    }
+    .payment-opt {
+      border: 2px solid var(--border);
+      border-radius: 12px; padding: 18px 14px;
+      display: flex; align-items: center; gap: 12px;
+      cursor: pointer; transition: var(--transition);
+      background: var(--white);
+    }
+    .payment-opt:hover { border-color: var(--primary); }
+    .payment-opt.selected { border-color: var(--accent); background: rgba(232,160,32,0.05); box-shadow: 0 0 0 3px rgba(232,160,32,0.12); }
+    .payment-logo {
+      width: 44px; height: 44px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; font-weight: 900; flex-shrink: 0;
+    }
+    .mtn-logo  { background: #FFC400; color: #000; }
+    .moov-logo { background: #005A9C; color: #fff; }
+    .payment-opt-info .p-name  { font-size: 14px; font-weight: 700; color: var(--dark); }
+    .payment-opt-info .p-label { font-size: 12px; color: var(--gray); margin-top: 2px; }
+
+    /* Instructions paiement */
+    .payment-instructions {
+      display: none;
+      background: var(--white); border-radius: 10px;
+      border: 1px solid var(--border); padding: 20px;
+      margin-bottom: 20px;
+    }
+    .payment-instructions.visible { display: block; }
+    .pay-step {
+      display: flex; gap: 14px; align-items: flex-start;
+      margin-bottom: 14px;
+    }
+    .pay-step:last-child { margin-bottom: 0; }
+    .pay-step-num {
+      width: 28px; height: 28px; min-width: 28px;
+      border-radius: 50%; background: var(--primary);
+      color: var(--white); font-size: 12px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .pay-step p { font-size: 13px; color: var(--text); line-height: 1.6; margin: 0; }
+    .pay-step strong { color: var(--primary); }
+    .pay-reference {
+      background: rgba(26,60,110,0.06);
+      border-radius: 8px; padding: 12px 16px;
+      font-size: 13px; color: var(--primary);
+      font-weight: 600; text-align: center;
+      margin-top: 12px; letter-spacing: 1px;
+    }
+
+    /* Bouton paiement */
+    .btn-pay {
+      width: 100%; padding: 18px;
+      font-size: 16px; font-weight: 800;
+      border-radius: 10px; border: none;
+      cursor: pointer; transition: var(--transition);
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      text-transform: uppercase; letter-spacing: 1px;
+    }
+    .btn-pay-mtn  { background: #FFC400; color: #000; }
+    .btn-pay-mtn:hover  { background: #e6b000; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(255,196,0,0.4); }
+    .btn-pay-moov { background: #005A9C; color: #fff; }
+    .btn-pay-moov:hover { background: #004a82; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,90,156,0.4); }
+    .btn-pay-disabled { background: var(--border); color: var(--gray); cursor: not-allowed; }
+
+    /* Modal succès */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+      z-index: 9999; display: none;
+      align-items: center; justify-content: center;
+    }
+    .modal-overlay.visible { display: flex; }
+    .modal-box {
+      background: var(--white); border-radius: 20px;
+      padding: 52px 40px; max-width: 460px; width: 90%;
+      text-align: center; animation: popIn 0.3s ease;
+    }
+    @keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .modal-icon { font-size: 64px; margin-bottom: 16px; }
+    .modal-box h3 { font-size: 22px; margin-bottom: 10px; color: var(--dark); }
+    .modal-box p  { font-size: 14px; color: var(--gray); line-height: 1.7; }
+
+    @media(max-width:1024px) {
+      .heberg-grid { grid-template-columns: 1fr; }
+      .heberg-card.featured { transform: none; }
+    }
+    @media(max-width:768px) {
+      .avantages-grid { grid-template-columns: 1fr; }
+      .extensions-grid { grid-template-columns: repeat(2,1fr); }
+      .commande-wrapper { grid-template-columns: 1fr; }
+      .commande-recap { position: static; }
+      .formule-selector { grid-template-columns: repeat(2,1fr); }
+    }
+  </style>
+</head>
+<body>
+<div id="site-header"></div>
+
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero" style="background:linear-gradient(135deg,#071525,#0f2744,#1a3c6e)">
+  <div class="hero-pattern"></div>
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <nav class="breadcrumb">
+        <a href="index.html">Accueil</a><span>›</span>
+        <a href="solutions-informatiques.html">Solutions Informatiques</a><span>›</span>
+        <span>Nom de Domaine .bj</span>
+      </nav>
+      <h1>Le Domaine <span style="color:var(--accent)">.bj</span> — Votre Identité Numérique au Bénin</h1>
+      <p>Enregistrez votre nom de domaine béninois et hébergez votre site web. Paiement simple via Mobile Money.</p>
+      <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap">
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-globe" style="color:var(--accent)"></i> Registraire agréé .bj
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-mobile-alt" style="color:var(--accent)"></i> Paiement MTN MoMo & Moov Money
+        </div>
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:8px;padding:10px 20px;display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,0.9)">
+          <i class="fas fa-shield-alt" style="color:var(--accent)"></i> SSL inclus
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AVANTAGES DU .BJ ===== -->
+<section style="padding:var(--section-py) 0;background:var(--white)">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="section-tag">Pourquoi le .bj ?</span>
+      <h2 class="section-title">Les Avantages d'un Nom de Domaine .bj</h2>
+      <p class="section-subtitle" style="margin:0 auto">Choisir le .bj c'est affirmer votre identité béninoise et bénéficier d'avantages concrets pour votre visibilité en ligne.</p>
+    </div>
+    <div class="avantages-grid">
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-search"></i></div>
+        <h4>Meilleur Référencement Local</h4>
+        <p>Un domaine .bj améliore votre positionnement sur Google pour les recherches effectuées depuis le Bénin. Vos clients locaux vous trouvent plus facilement.</p>
+      </div>
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-handshake"></i></div>
+        <h4>Crédibilité & Confiance</h4>
+        <p>Un nom de domaine .bj inspire confiance à vos clients béninois. Il montre votre ancrage local et votre sérieux en tant qu'entreprise établie au Bénin.</p>
+      </div>
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Protégez Votre Marque</h4>
+        <p>Réservez votre nom de domaine avant vos concurrents. Évitez toute tentative de spéculation ou d'usurpation de votre identité numérique au Bénin.</p>
+      </div>
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-bolt"></i></div>
+        <h4>Enregistrement Rapide</h4>
+        <p>AI Bénin simplifie les démarches. Votre domaine .bj est enregistré rapidement, directement depuis cette page, sans paperasse complexe.</p>
+      </div>
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>Identité Béninoise Affirmée</h4>
+        <p>Le .bj est le symbole du Bénin sur Internet. Montrez votre appartenance locale et renforcez votre image auprès des institutions, partenaires et clients béninois.</p>
+      </div>
+      <div class="avantage-card fade-up">
+        <div class="avantage-icon"><i class="fas fa-headset"></i></div>
+        <h4>Support Local Dédié</h4>
+        <p>En cas de problème, une équipe AI Bénin basée à Abomey-Calavi est disponible pour vous aider. Pas de support offshore — un interlocuteur local réactif.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXTENSIONS DISPONIBLES ===== -->
+<section class="extensions-section">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;position:relative;z-index:1">
+      <span class="section-tag" style="color:var(--accent)">Extensions disponibles</span>
+      <h2 class="section-title" style="color:var(--white)">Choisissez Votre Extension .bj</h2>
+      <p style="color:rgba(255,255,255,0.65);max-width:560px;margin:0 auto;line-height:1.8">Chaque extension correspond à un type d'organisation. AI Bénin gère l'enregistrement de toutes les extensions .bj officielles.</p>
+    </div>
+    <div class="extensions-grid">
+      <div class="ext-card fade-up">
+        <div class="ext-name">.bj</div>
+        <div class="ext-desc">Usage général — ouvert à tous</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.com.bj</div>
+        <div class="ext-desc">Entreprises à caractère commercial</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.org.bj</div>
+        <div class="ext-desc">Organisations non gouvernementales</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.net.bj</div>
+        <div class="ext-desc">Entreprises dans les TIC et réseaux</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.nom.bj</div>
+        <div class="ext-desc">Particuliers et usage personnel</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.asso.bj</div>
+        <div class="ext-desc">Associations et collectifs</div>
+        <div class="ext-price">10 000 FCFA / an</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.gouv.bj</div>
+        <div class="ext-desc">Institutions gouvernementales *</div>
+        <div class="ext-price">Sur autorisation</div>
+      </div>
+      <div class="ext-card fade-up">
+        <div class="ext-name">.edu.bj</div>
+        <div class="ext-desc">Établissements d'enseignement *</div>
+        <div class="ext-price">Sur autorisation</div>
+      </div>
+    </div>
+    <p style="text-align:center;color:rgba(255,255,255,0.45);font-size:12px;margin-top:20px;position:relative;z-index:1">* Les extensions .gouv.bj et .edu.bj nécessitent une autorisation préalable de l'ARCEP.</p>
+  </div>
+</section>
+
+<!-- ===== HÉBERGEMENT WEB ===== -->
+<section class="hebergement-section" id="hebergement">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="section-tag">Hébergement Web</span>
+      <h2 class="section-title">Hébergez Votre Site au Bénin</h2>
+      <p class="section-subtitle" style="margin:0 auto">Des formules d'hébergement sécurisées avec SSL inclus, adaptées à tous les budgets. Choisissez la formule qui correspond à votre projet.</p>
+    </div>
+    <div class="heberg-grid">
+
+      <!-- BASIC -->
+      <article class="heberg-card fade-up">
+        <div class="heberg-header">
+          <div class="heberg-name">Basic</div>
+          <div class="heberg-desc">Idéal pour un site vitrine ou blog</div>
+          <div class="heberg-price">15 000 <span>FCFA TTC / an</span></div>
+        </div>
+        <div class="heberg-features">
+          <div class="heberg-feature"><i class="fas fa-envelope"></i> 5 Adresses email</div>
+          <div class="heberg-feature"><i class="fas fa-database"></i> 5 GB de stockage</div>
+          <div class="heberg-feature"><i class="fas fa-server"></i> 1 Compte FTP</div>
+          <div class="heberg-feature"><i class="fas fa-table"></i> 1 Base de données</div>
+          <div class="heberg-feature"><i class="fas fa-lock"></i> SSL AutoSSL inclus</div>
+          <div class="heberg-feature"><i class="fas fa-sitemap"></i> 2 Sous-domaines</div>
+        </div>
+        <div class="heberg-footer">
+          <a href="#commander" onclick="preselectFormule('basic')" class="btn btn-outline" style="width:100%;justify-content:center">
+            <i class="fas fa-shopping-cart"></i> Choisir Basic
+          </a>
+        </div>
+      </article>
+
+      <!-- PREMIUM -->
+      <article class="heberg-card featured fade-up">
+        <div class="heberg-badge">Populaire</div>
+        <div class="heberg-header">
+          <div class="heberg-name">Premium</div>
+          <div class="heberg-desc">Pour les PME et boutiques en ligne</div>
+          <div class="heberg-price">30 000 <span>FCFA TTC / an</span></div>
+        </div>
+        <div class="heberg-features">
+          <div class="heberg-feature"><i class="fas fa-envelope"></i> 50 Adresses email</div>
+          <div class="heberg-feature"><i class="fas fa-database"></i> 50 GB de stockage</div>
+          <div class="heberg-feature"><i class="fas fa-server"></i> 10 Comptes FTP</div>
+          <div class="heberg-feature"><i class="fas fa-table"></i> 10 Bases de données</div>
+          <div class="heberg-feature"><i class="fas fa-lock"></i> SSL AutoSSL inclus</div>
+          <div class="heberg-feature"><i class="fas fa-sitemap"></i> Sous-domaines illimités</div>
+        </div>
+        <div class="heberg-footer">
+          <a href="#commander" onclick="preselectFormule('premium')" class="btn btn-primary" style="width:100%;justify-content:center">
+            <i class="fas fa-shopping-cart"></i> Choisir Premium
+          </a>
+        </div>
+      </article>
+
+      <!-- PREMIUM PLUS -->
+      <article class="heberg-card fade-up">
+        <div class="heberg-header">
+          <div class="heberg-name">Premium Plus</div>
+          <div class="heberg-desc">Pour les grandes structures et agences</div>
+          <div class="heberg-price">60 000 <span>FCFA TTC / an</span></div>
+        </div>
+        <div class="heberg-features">
+          <div class="heberg-feature"><i class="fas fa-envelope"></i> Emails illimités</div>
+          <div class="heberg-feature"><i class="fas fa-database"></i> 100 GB de stockage</div>
+          <div class="heberg-feature"><i class="fas fa-server"></i> Comptes FTP illimités</div>
+          <div class="heberg-feature"><i class="fas fa-table"></i> Bases de données illimitées</div>
+          <div class="heberg-feature"><i class="fas fa-lock"></i> SSL AutoSSL inclus</div>
+          <div class="heberg-feature"><i class="fas fa-sitemap"></i> Sous-domaines illimités</div>
+        </div>
+        <div class="heberg-footer">
+          <a href="#commander" onclick="preselectFormule('premium-plus')" class="btn btn-outline" style="width:100%;justify-content:center">
+            <i class="fas fa-shopping-cart"></i> Choisir Premium Plus
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMMANDER & PAYER ===== -->
+<section class="commande-section" id="commander">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:48px">
+      <span class="section-tag">Commande en ligne</span>
+      <h2 class="section-title">Commandez et Payez en Quelques Minutes</h2>
+      <p class="section-subtitle" style="margin:0 auto">Remplissez le formulaire, choisissez votre formule et payez directement via Mobile Money.</p>
+    </div>
+    <div class="commande-wrapper">
+
+      <!-- Récapitulatif -->
+      <div class="commande-recap fade-up">
+        <h3><i class="fas fa-receipt" style="color:var(--accent);margin-right:10px"></i>Récapitulatif</h3>
+        <div class="recap-item">
+          <span>Formule sélectionnée</span>
+          <strong id="recapFormule">—</strong>
+        </div>
+        <div class="recap-item">
+          <span>Nom de domaine .bj</span>
+          <strong>10 000 FCFA/an</strong>
+        </div>
+        <div class="recap-item">
+          <span>Hébergement</span>
+          <strong id="recapHeberg">—</strong>
+        </div>
+        <div class="recap-item">
+          <span>SSL AutoSSL</span>
+          <strong style="color:#10b981">Inclus ✓</strong>
+        </div>
+        <div class="recap-total">
+          <div class="recap-total-label">Total à payer</div>
+          <div class="recap-total-amount" id="recapTotal">— FCFA</div>
+        </div>
+        <div style="margin-top:20px;padding:14px;background:rgba(255,255,255,0.06);border-radius:8px">
+          <p style="font-size:12px;color:rgba(255,255,255,0.6);line-height:1.7;margin:0">
+            <i class="fas fa-info-circle" style="color:var(--accent);margin-right:6px"></i>
+            Le domaine .bj est inclus dans toutes les formules. Votre commande sera traitée sous 24h ouvrables après confirmation du paiement.
+          </p>
+        </div>
+      </div>
+
+      <!-- Formulaire de commande -->
+      <div class="commande-form-box fade-up">
+        <h3><i class="fas fa-shopping-cart" style="color:var(--accent);margin-right:10px"></i>Votre Commande</h3>
+
+        <!-- Sélecteur de formule -->
+        <div style="margin-bottom:20px">
+          <label style="display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--dark);margin-bottom:12px">1. Choisissez votre formule *</label>
+          <div class="formule-selector">
+            <div class="formule-opt" id="fopt-domaine" onclick="selectFormule('domaine')">
+              <div class="f-name">🌐 Domaine</div>
+              <div class="f-price">10 000 F</div>
+            </div>
+            <div class="formule-opt" id="fopt-basic" onclick="selectFormule('basic')">
+              <div class="f-name">Basic</div>
+              <div class="f-price">15 000 F</div>
+            </div>
+            <div class="formule-opt" id="fopt-premium" onclick="selectFormule('premium')">
+              <div class="f-name">Premium</div>
+              <div class="f-price">30 000 F</div>
+            </div>
+            <div class="formule-opt" id="fopt-premium-plus" onclick="selectFormule('premium-plus')">
+              <div class="f-name">Prem. Plus</div>
+              <div class="f-price">60 000 F</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Infos client -->
+        <div style="margin-bottom:20px">
+          <label style="display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--dark);margin-bottom:16px">2. Vos informations</label>
+          <div class="form-row">
+            <div class="form-group"><label>Nom *</label><input type="text" id="clientNom" placeholder="KOFFI" required /></div>
+            <div class="form-group"><label>Prénom *</label><input type="text" id="clientPrenom" placeholder="Jean" required /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Téléphone *</label><input type="tel" id="clientTel" placeholder="+229 01 XX XX XX XX" required /></div>
+            <div class="form-group"><label>Email *</label><input type="email" id="clientEmail" placeholder="jean@email.com" required /></div>
+          </div>
+          <div class="form-group">
+            <label>Nom de domaine souhaité *</label>
+            <div style="display:flex;gap:0;align-items:stretch">
+              <input type="text" id="clientDomaine" placeholder="monentreprise" required
+                style="border-radius:8px 0 0 8px;border-right:none;flex:1" />
+              <div style="background:var(--primary);color:var(--white);padding:12px 16px;border-radius:0 8px 8px 0;font-weight:700;font-size:14px;display:flex;align-items:center;white-space:nowrap">.bj</div>
+            </div>
+            <small style="font-size:12px;color:var(--gray);margin-top:6px;display:block">Ex : monentreprise → monentreprise.bj</small>
+          </div>
+        </div>
+
+        <!-- Paiement Mobile Money -->
+        <div>
+          <label style="display:block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--dark);margin-bottom:16px">3. Mode de paiement *</label>
+          <div class="payment-selector">
+            <div class="payment-opt" id="popt-mtn" onclick="selectPayment('mtn')">
+              <div class="payment-logo mtn-logo">M</div>
+              <div class="payment-opt-info">
+                <div class="p-name">MTN MoMo</div>
+                <div class="p-label">Mobile Money MTN</div>
+              </div>
+            </div>
+            <div class="payment-opt" id="popt-moov" onclick="selectPayment('moov')">
+              <div class="payment-logo moov-logo">Mv</div>
+              <div class="payment-opt-info">
+                <div class="p-name">Moov Money</div>
+                <div class="p-label">Flooz Moov Africa</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Instructions MTN -->
+          <div class="payment-instructions" id="instr-mtn">
+            <p style="font-size:14px;font-weight:700;color:var(--primary);margin-bottom:14px"><i class="fas fa-mobile-alt" style="color:#FFC400;margin-right:8px"></i>Instructions MTN MoMo</p>
+            <div class="pay-step">
+              <div class="pay-step-num">1</div>
+              <p>Composez <strong>*880#</strong> sur votre téléphone MTN ou ouvrez l'application <strong>MTN MoMo</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">2</div>
+              <p>Sélectionnez <strong>Paiement marchand</strong> puis entrez le numéro marchand AI Bénin : <strong>+229 01 20 22 73 44</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">3</div>
+              <p>Entrez le montant exact correspondant à votre formule et confirmez avec votre <strong>code PIN MTN</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">4</div>
+              <p>Dans la référence / motif, mentionnez votre <strong>nom de domaine souhaité</strong></p>
+            </div>
+            <div class="pay-reference" id="mtn-ref">Montant : — FCFA · Marchand : +229 01 20 22 73 44</div>
+          </div>
+
+          <!-- Instructions Moov -->
+          <div class="payment-instructions" id="instr-moov">
+            <p style="font-size:14px;font-weight:700;color:var(--primary);margin-bottom:14px"><i class="fas fa-mobile-alt" style="color:#005A9C;margin-right:8px"></i>Instructions Moov Money (Flooz)</p>
+            <div class="pay-step">
+              <div class="pay-step-num">1</div>
+              <p>Composez <strong>*555#</strong> sur votre téléphone Moov ou ouvrez l'application <strong>Moov Money</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">2</div>
+              <p>Sélectionnez <strong>Paiement de factures</strong> puis entrez le numéro AI Bénin : <strong>+229 01 94 60 65 65</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">3</div>
+              <p>Entrez le montant exact correspondant à votre formule et confirmez avec votre <strong>code PIN Moov</strong></p>
+            </div>
+            <div class="pay-step">
+              <div class="pay-step-num">4</div>
+              <p>Dans la référence / motif, mentionnez votre <strong>nom de domaine souhaité</strong></p>
+            </div>
+            <div class="pay-reference" id="moov-ref">Montant : — FCFA · Numéro : +229 01 94 60 65 65</div>
+          </div>
+
+          <!-- Bouton de paiement -->
+          <button class="btn-pay btn-pay-disabled" id="btnPayer" onclick="validerCommande()">
+            <i class="fas fa-lock"></i> <span id="btnPayerLabel">Sélectionnez une formule et un mode de paiement</span>
+          </button>
+
+          <p style="text-align:center;margin-top:14px;font-size:12px;color:var(--gray)">
+            <i class="fas fa-shield-alt" style="color:var(--accent)"></i>
+            Votre commande est traitée sous 24h ouvrables après confirmation du paiement.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MODAL SUCCÈS ===== -->
+<div class="modal-overlay" id="modalSucces">
+  <div class="modal-box">
+    <div class="modal-icon">🎉</div>
+    <h3>Commande enregistrée !</h3>
+    <p id="modalText">Votre demande a bien été enregistrée. Effectuez le paiement Mobile Money selon les instructions, puis notre équipe activera votre domaine sous 24h ouvrables.</p>
+    <div style="margin-top:24px;padding:16px;background:var(--gray-light);border-radius:10px;font-size:13px;color:var(--text);line-height:1.7">
+      Pour toute question : <strong>+229 01 20 22 73 44</strong><br>
+      ou <strong>aibenin.sa@aibenin.bj</strong>
+    </div>
+    <button onclick="document.getElementById('modalSucces').classList.remove('visible')" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:20px">
+      <i class="fas fa-check"></i> Compris, merci !
+    </button>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script src="components.js"></script>
+<script src="main.js"></script>
+<script>
+  AIBeninComponents.init('services');
+
+  const FORMULES = {
+    'domaine':      { label: 'Domaine .bj uniquement', heberg: '—',            prix: 10000  },
+    'basic':        { label: 'Basic',                  heberg: '15 000 FCFA',  prix: 25000  },
+    'premium':      { label: 'Premium',                heberg: '30 000 FCFA',  prix: 40000  },
+    'premium-plus': { label: 'Premium Plus',           heberg: '60 000 FCFA',  prix: 70000  }
+  };
+
+  let selectedFormule  = null;
+  let selectedPayment  = null;
+
+  function formatFCFA(n) {
+    return new Intl.NumberFormat('fr-FR').format(n) + ' FCFA';
+  }
+
+  function selectFormule(key) {
+    // UI
+    document.querySelectorAll('.formule-opt').forEach(o => o.classList.remove('selected'));
+    document.getElementById('fopt-' + key).classList.add('selected');
+    selectedFormule = key;
+
+    // Récap
+    const f = FORMULES[key];
+    document.getElementById('recapFormule').textContent = f.label;
+    document.getElementById('recapHeberg').textContent  = f.heberg;
+    document.getElementById('recapTotal').textContent   = formatFCFA(f.prix);
+
+    // Références montant dans instructions
+    document.getElementById('mtn-ref').textContent  = 'Montant : ' + formatFCFA(f.prix) + ' · Marchand : +229 01 20 22 73 44';
+    document.getElementById('moov-ref').textContent = 'Montant : ' + formatFCFA(f.prix) + ' · Numéro : +229 01 94 60 65 65';
+
+    updateBtnPayer();
+  }
+
+  function selectPayment(mode) {
+    document.querySelectorAll('.payment-opt').forEach(o => o.classList.remove('selected'));
+    document.querySelectorAll('.payment-instructions').forEach(i => i.classList.remove('visible'));
+    document.getElementById('popt-' + mode).classList.add('selected');
+    document.getElementById('instr-' + mode).classList.add('visible');
+    selectedPayment = mode;
+    updateBtnPayer();
+  }
+
+  function updateBtnPayer() {
+    const btn   = document.getElementById('btnPayer');
+    const label = document.getElementById('btnPayerLabel');
+
+    if (!selectedFormule || !selectedPayment) {
+      btn.className = 'btn-pay btn-pay-disabled';
+      label.textContent = 'Sélectionnez une formule et un mode de paiement';
+      return;
+    }
+
+    const f = FORMULES[selectedFormule];
+    if (selectedPayment === 'mtn') {
+      btn.className = 'btn-pay btn-pay-mtn';
+      label.textContent = 'Payer ' + formatFCFA(f.prix) + ' via MTN MoMo';
+    } else {
+      btn.className = 'btn-pay btn-pay-moov';
+      label.textContent = 'Payer ' + formatFCFA(f.prix) + ' via Moov Money';
+    }
+  }
+
+  function preselectFormule(key) {
+    // Appelé depuis les boutons "Choisir" des cards hébergement
+    setTimeout(() => selectFormule(key), 100);
+  }
+
+  function validerCommande() {
+    if (!selectedFormule || !selectedPayment) return;
+
+    const nom     = document.getElementById('clientNom').value.trim();
+    const prenom  = document.getElementById('clientPrenom').value.trim();
+    const tel     = document.getElementById('clientTel').value.trim();
+    const email   = document.getElementById('clientEmail').value.trim();
+    const domaine = document.getElementById('clientDomaine').value.trim();
+
+    if (!nom || !prenom || !tel || !email || !domaine) {
+      showToast('Veuillez remplir tous les champs obligatoires.', 'error');
+      return;
+    }
+
+    const f = FORMULES[selectedFormule];
+    const payLabel = selectedPayment === 'mtn' ? 'MTN MoMo' : 'Moov Money';
+
+    document.getElementById('modalText').innerHTML =
+      `Commande pour <strong>${prenom} ${nom}</strong> — Domaine : <strong>${domaine}.bj</strong><br>
+       Formule : <strong>${f.label}</strong> · Montant : <strong>${formatFCFA(f.prix)}</strong><br>
+       Mode de paiement : <strong>${payLabel}</strong><br><br>
+       Effectuez le paiement selon les instructions affichées, puis notre équipe activera votre domaine sous <strong>24h ouvrables</strong>.`;
+
+    document.getElementById('modalSucces').classList.add('visible');
+  }
+
+  // Pré-sélection via URL param (ex: depuis solutions-informatiques.html?formule=premium)
+  const urlParams = new URLSearchParams(window.location.search);
+  const formuleParam = urlParams.get('formule');
+  if (formuleParam && FORMULES[formuleParam]) selectFormule(formuleParam);
+</script>
+</body>
+</html>
